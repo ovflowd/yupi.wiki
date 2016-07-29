@@ -11,5 +11,5 @@
 </pre>
 ***
 # Welcome to `Yupi` Emulator <b>wiki page</b>
-### here you can see <b>API</b> Docs and Other Documentations.
+### Here you can see <b>API</b> Docs and Other Documentations.
 ### Observation.: This page is under construction
